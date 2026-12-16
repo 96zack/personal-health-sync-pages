@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal Health Sync is an owner-operated Mac utility for read-only Google Health data, private summaries, and personal health reports.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Personal Health Sync — Private health data summaries</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">P</span>Personal Health Sync</a>
+    <nav aria-label="Main navigation"><a href="privacy.html">Privacy policy</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Personal use · Owner-operated Mac utility</p>
+      <h1>Your health data.<br>Clear, private summaries.</h1>
+      <p class="lead">Personal Health Sync reads the owner's Google Health sleep, recovery, and activity records, including Fitbit Air observations, and prepares daily summaries with 7-day and 28-day context.</p>
+      <p>It runs on the owner's Mac. Google Health access is read-only. This public website explains the application; it does not collect or display health records, handle sign-in, or run the synchronization.</p>
+      <a class="button" href="privacy.html">Read the privacy policy <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="section" aria-labelledby="flow-title">
+      <p class="eyebrow">How it works</p><h2 id="flow-title">One personal reporting workflow</h2>
+      <ol class="flow">
+        <li><span class="step">01</span><h3>Read Google Health</h3><p>The owner authorizes read access to health measurements, sleep, and activity. The utility does not edit the source records.</p></li>
+        <li><span class="step">02</span><h3>Process on the Mac</h3><p>Private source snapshots support source-separated observations, baseline statistics, quality checks, and synchronization history.</p></li>
+        <li><span class="step">03</span><h3>Publish private summaries</h3><p>A separate Drive authorization updates two designated health summary files and reads them back to check publication.</p></li>
+        <li><span class="step">04</span><h3>Read personal reports</h3><p>With the owner's separate authorization, ChatGPT reads those Drive files for daily and follow-up health reports.</p></li>
+      </ol>
+      <aside class="notice"><strong>Health summaries remain sensitive.</strong> Removing credentials and unnecessary identifiers does not make observations anonymous. They belong in the owner's private storage, never in this website or its public repository.</aside>
+    </section>
+
+    <section class="section columns" aria-labelledby="scope-title">
+      <div><p class="eyebrow">Purpose &amp; boundaries</p><h2 id="scope-title">Personal wellness analytics, with source context.</h2></div>
+      <div><p>Available records can include HRV, resting heart rate, sleep stages, respiratory rate, oxygen saturation, temperature derivations, steps, active energy, and exercise. Coverage and missing values are reported rather than invented.</p><p>Fitbit Air and imported sources are distinguished. Existing Apple Health and SynFit reporting remain separate; this application does not silently merge their records or add duplicate workout totals.</p><p>The utility prepares descriptive data. The owner may request interpretation in ChatGPT. It does not write directly into ChatGPT Health and is not a medical device or diagnostic service.</p></div>
+    </section>
+
+    <section class="section columns" aria-labelledby="control-title">
+      <div><p class="eyebrow">Data controls</p><h2 id="control-title">Authorization is yours to manage.</h2></div>
+      <div><p>Credentials are held in macOS Keychain. Private local files use restricted permissions; the deployment requires encrypted local storage. Drive publishing checks that its destination remains private.</p><p>Local history has no automatic expiry. The owner can stop the Health scheduler, revoke access, and delete retained local, Drive, and ChatGPT data separately. <a href="privacy.html#retention">See retention and deletion details.</a></p><p>Google API data is used for the disclosed personal reporting workflow under the applicable <a href="privacy.html#limited-use">Google API policies and Limited Use requirements</a>. ChatGPT settings must also be configured appropriately before sharing health data.</p></div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">About the application</p><h2 id="contact-title">Operated by 96zack.</h2><p>A single-user personal utility, with no public registration. It is independently operated and is not an official Google, Fitbit, Apple, or OpenAI product.</p></div>
+      <div><h3>Questions or privacy requests</h3><p>For private requests, use the user support email shown on the application's Google OAuth consent screen. The operator can act on the owner's local deployment.</p><p><a href="https://github.com/96zack">Operator's GitHub profile</a> · <a href="https://github.com/96zack/personal-health-sync-pages/issues">Public documentation questions</a></p><p class="small">Do not post health information, account details, or credentials in public issues.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><span>Personal Health Sync · Public application information</span><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
